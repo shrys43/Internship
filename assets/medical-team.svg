@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
+  <title id="title">Ramaul Hospital care team</title>
+  <desc id="desc">Illustration of three hospital clinicians ready to help.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e5f4f0"/><stop offset="1" stop-color="#f8eee0"/></linearGradient></defs>
+  <rect width="760" height="520" rx="34" fill="url(#bg)"/>
+  <circle cx="620" cy="93" r="52" fill="#d2eae4"/>
+  <path d="M56 415h648" stroke="#bfd8d1" stroke-width="8" stroke-linecap="round"/>
+  <rect x="68" y="93" width="160" height="214" rx="18" fill="#fff" opacity=".8"/>
+  <rect x="86" y="111" width="124" height="178" rx="10" fill="#d7eee8"/>
+  <path d="M148 111v178M86 200h124" stroke="#fff" stroke-width="9"/>
+  <circle cx="339" cy="181" r="58" fill="#b87953"/>
+  <path d="M281 174c4-61 34-88 72-88 36 0 62 25 65 75-31 0-51-13-68-34-14 25-35 40-69 47z" fill="#263e3c"/>
+  <circle cx="320" cy="184" r="5" fill="#293d3b"/><circle cx="360" cy="184" r="5" fill="#293d3b"/>
+  <path d="M322 208c11 9 23 9 34 0" fill="none" stroke="#704530" stroke-width="4" stroke-linecap="round"/>
+  <path d="M246 413c7-102 38-167 94-167 58 0 91 66 98 167z" fill="#fff"/>
+  <path d="m329 249-20 35 31 34 30-34-20-35" fill="#148d83"/>
+  <path d="M337 318v94" stroke="#148d83" stroke-width="4"/>
+  <circle cx="491" cy="192" r="54" fill="#e2b08b"/>
+  <path d="M437 179c3-51 26-75 61-75 31 0 54 22 57 66-28 3-44-8-60-28-13 22-30 33-58 37z" fill="#534137"/>
+  <circle cx="473" cy="194" r="4" fill="#293d3b"/><circle cx="510" cy="194" r="4" fill="#293d3b"/>
+  <path d="M475 215c10 8 21 8 31 0" fill="none" stroke="#91654e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M421 414c7-96 35-151 81-151 48 0 78 57 84 151z" fill="#148d83"/>
+  <path d="M450 278c10-15 20-23 42-23 21 0 32 8 43 23l-32 31h-23z" fill="#fff"/>
+  <circle cx="610" cy="254" r="47" fill="#d79c73"/>
+  <path d="M563 246c1-45 21-69 51-69 29 0 48 21 50 61-24 4-40-7-53-24-11 19-25 29-48 32z" fill="#49382f"/>
+  <circle cx="593" cy="256" r="4" fill="#293d3b"/><circle cx="625" cy="256" r="4" fill="#293d3b"/>
+  <path d="M577 275c9 7 18 7 27 0" fill="none" stroke="#704530" stroke-width="4" stroke-linecap="round"/>
+  <path d="M543 414c6-74 29-120 67-120 39 0 63 47 68 120z" fill="#f1c782"/>
+  <circle cx="665" cy="145" r="23" fill="#fff"/><path d="M665 133v24M653 145h24" stroke="#148d83" stroke-width="6" stroke-linecap="round"/>
+</svg>

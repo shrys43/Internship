@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">Illustrated doctor profile</title>
+  <rect width="480" height="360" fill="#f8eee0"/>
+  <circle cx="78" cy="58" r="63" fill="#f1dfc7"/>
+  <path d="M66 360c8-103 61-157 174-157s167 54 175 157" fill="#148d83"/>
+  <path d="M210 216h60l25 59-55 51-55-51z" fill="#fff"/>
+  <path d="M200 225 160 245l31 115h54V269zM280 225l40 20-31 115h-54V269z" fill="#fdfefe"/>
+  <path d="m229 270 11 20 12-20 19 90h-61z" fill="#e1a85f"/>
+  <ellipse cx="240" cy="142" rx="77" ry="91" fill="#e2b08b"/>
+  <path d="M162 135c-4-73 26-110 81-110 53 0 82 35 81 99-26-2-58-19-78-47-17 33-46 50-84 58z" fill="#534137"/>
+  <path d="M167 113c6-53 34-80 77-80 42 0 70 25 80 74-23-8-43-22-58-41-22 25-53 42-99 47z" fill="#534137"/>
+  <circle cx="211" cy="145" r="6" fill="#263e3c"/><circle cx="269" cy="145" r="6" fill="#263e3c"/>
+  <path d="M220 182c12 10 28 10 40 0" fill="none" stroke="#91654e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M209 214c10 9 21 13 31 13s22-4 31-13" fill="#cf9475"/>
+  <circle cx="355" cy="282" r="35" fill="#fff"/><path d="M355 265c-8-13-24-9-24 5 0 14 24 31 24 31s24-17 24-31c0-14-16-18-24-5z" fill="#e58c7b"/>
+</svg>

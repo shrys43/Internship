@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const isOpen = navbar.classList.toggle("nav-toggle");
       menuToggle.setAttribute("aria-expanded", String(isOpen));
       menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
-      menuToggle.innerHTML = `<i class="fas ${isOpen ? "fa-xmark" : "fa-bars"}" aria-hidden="true"></i>`;
+      menuToggle.innerHTML = `<svg aria-hidden="true"><use href="assets/icons.svg#${isOpen ? "close" : "menu"}"></use></svg>`;
     });
 
     navbar.addEventListener("click", (event) => {
@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", () => {
         navbar.classList.remove("nav-toggle");
         menuToggle.setAttribute("aria-expanded", "false");
         menuToggle.setAttribute("aria-label", "Open navigation");
-        menuToggle.innerHTML = '<i class="fas fa-bars" aria-hidden="true"></i>';
+        menuToggle.innerHTML = '<svg aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg>';
       }
     });
   }
@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", () => {
       input.type = reveal ? "text" : "password";
       toggle.setAttribute("aria-pressed", String(reveal));
       toggle.setAttribute("aria-label", reveal ? "Hide password" : "Show password");
-      toggle.innerHTML = `<i class="fa-regular ${reveal ? "fa-eye-slash" : "fa-eye"}" aria-hidden="true"></i>`;
+      toggle.innerHTML = '<svg aria-hidden="true"><use href="assets/icons.svg#eye-toggle"></use></svg>';
     });
   });
 
@@ -36,6 +36,13 @@ document.addEventListener("DOMContentLoaded", () => {
       event.preventDefault();
       const status = form.querySelector(".form-status");
       status.textContent = "This demo portal is not connected to an authentication service. No sign-in was attempted.";
+    });
+  });
+
+  document.querySelectorAll("[data-demo-form]").forEach((form) => {
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      form.querySelector(".form-status").textContent = "This demo form does not send or store your information. Please call or email the hospital directly.";
     });
   });
 });

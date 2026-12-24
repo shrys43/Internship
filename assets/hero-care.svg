@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">A doctor caring for a patient</title>
+  <desc id="desc">Friendly illustration of a doctor talking with a patient in a bright clinic.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e5f4f0"/><stop offset="1" stop-color="#f8eee0"/></linearGradient>
+    <linearGradient id="coat" x1="0" x2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e7f3f0"/></linearGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#wall)"/>
+  <circle cx="740" cy="120" r="115" fill="#d2eae4"/>
+  <path d="M0 530c170-80 250 40 410-15s300-90 490-10v195H0z" fill="#d7eae5"/>
+  <rect x="83" y="106" width="270" height="264" rx="26" fill="#fff" opacity=".8"/>
+  <rect x="111" y="135" width="214" height="205" rx="15" fill="#d9efea"/>
+  <path d="M219 135v205M111 238h214" stroke="#fff" stroke-width="12"/>
+  <rect x="425" y="199" width="325" height="260" rx="32" fill="#fff" opacity=".62"/>
+  <path d="M563 200v258" stroke="#d8e9e5" stroke-width="3"/>
+  <ellipse cx="604" cy="580" rx="252" ry="33" fill="#bfd8d1" opacity=".6"/>
+  <path d="M293 565c8-100 55-171 142-171s136 69 145 171v83H293z" fill="#d79c73"/>
+  <path d="M302 516c-48 12-89 38-105 91l-17 63h207V527z" fill="#d79c73"/>
+  <path d="M431 394c-43 0-73-34-73-78v-45c0-45 32-76 73-76s74 31 74 76v45c0 44-31 78-74 78z" fill="#b87953"/>
+  <path d="M358 290c2-66 37-104 82-104 42 0 70 26 75 78-35 2-59-12-79-35-16 29-42 47-78 61z" fill="#263e3c"/>
+  <path d="M408 318c15 11 31 11 46 0" fill="none" stroke="#704530" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="405" cy="284" r="5" fill="#293d3b"/><circle cx="456" cy="284" r="5" fill="#293d3b"/>
+  <path d="M355 419c27-32 48-38 76-38 31 0 56 10 82 40l-27 188H365z" fill="url(#coat)"/>
+  <path d="m428 385-19 38 25 25 23-25-20-38" fill="#148d83"/>
+  <path d="M429 449v129" stroke="#148d83" stroke-width="4"/>
+  <rect x="473" y="478" width="31" height="39" rx="5" fill="#f3ce97"/>
+  <path d="M633 600c6-73 39-122 101-122s96 50 102 122v51H633z" fill="#148d83"/>
+  <path d="M679 486c-39-5-57-33-57-68 0-39 27-66 65-66 39 0 64 28 64 66 0 40-24 69-72 68z" fill="#e2b08b"/>
+  <path d="M623 415c-8-56 19-87 67-87 39 0 64 26 67 72-31 4-50-8-68-27-15 21-36 35-66 42z" fill="#534137"/>
+  <path d="M660 437c12 9 25 9 37 0" fill="none" stroke="#91654e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="660" cy="410" r="4" fill="#293d3b"/><circle cx="701" cy="410" r="4" fill="#293d3b"/>
+  <path d="M510 474c44 0 74 11 111 42l36 48-27 30-58-42-63-4z" fill="#fff"/>
+  <path d="m635 551 45 14 12 20-25 16-40-26z" fill="#e2b08b"/>
+  <circle cx="781" cy="235" r="44" fill="#fff"/><path d="M781 212v46M758 235h46" stroke="#148d83" stroke-width="11" stroke-linecap="round"/>
+</svg>
