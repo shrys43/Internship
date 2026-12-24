@@ -459,3 +459,422 @@ header .fa-times{
         padding: 0;
     }
 }
+
+/* Refined hospital landing, team and portal pages */
+:root {
+    --blue: #148d83;
+    --black: #193b46;
+    --wigth: #fff;
+    --ink: #193b46;
+    --muted: #6b8286;
+    --teal: #148d83;
+    --teal-dark: #0e716a;
+    --mint: #e8f5f2;
+    --cream: #f7faf8;
+}
+.modern-site {
+    color: var(--ink);
+    background: #fff;
+    font-family: "Roboto", sans-serif;
+    text-transform: none;
+}
+.modern-site * { text-transform: none; }
+.modern-site a { color: inherit; }
+.modern-site .site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    height: 8.5rem;
+    padding: 0 max(6.5%, calc((100% - 124rem) / 2));
+    background: rgba(255,255,255,.97);
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    box-shadow: 0 1px 0 rgba(25,59,70,.07);
+}
+.modern-site .logo {
+    flex-shrink: 0;
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: -.07rem;
+    color: var(--ink);
+}
+.modern-site .logo span:first-child, .modern-site .logo span:nth-child(2) { color: var(--teal); }
+.modern-site .logo .logo-dot { color: #e4a95c; }
+.modern-site .site-header .navbar ul { gap: 2.2rem; }
+.modern-site .site-header .navbar ul li { margin: 0; }
+.modern-site .site-header .navbar ul li a {
+    position: relative;
+    color: #52696e;
+    font-size: 1.35rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+.modern-site .site-header .navbar ul li a:hover, .modern-site .site-header .navbar ul li a.active { color: var(--teal); }
+.modern-site .site-header .navbar ul li a.active::after {
+    content: "";
+    position: absolute;
+    width: .5rem;
+    height: .5rem;
+    left: calc(50% - .25rem);
+    bottom: -1rem;
+    background: #e4a95c;
+    border-radius: 50%;
+}
+.modern-site .header-login {
+    display: inline-flex;
+    align-items: center;
+    gap: .8rem;
+    flex-shrink: 0;
+    padding: 1.15rem 1.65rem;
+    color: var(--teal) !important;
+    background: #edf7f5;
+    border-radius: .7rem;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+.modern-site .header-login:hover { color: #fff !important; background: var(--teal); }
+.modern-site .menu-toggle { display: none; }
+.modern-site .hero {
+    position: relative;
+    isolation: isolate;
+    min-height: 67rem;
+    padding: 16rem max(6.5%, calc((100% - 124rem) / 2)) 8rem;
+    display: grid;
+    grid-template-columns: 1fr 1.02fr;
+    align-items: center;
+    gap: 5rem;
+    overflow: hidden;
+    background: #f5faf8;
+}
+.modern-site .hero-decoration {
+    position: absolute;
+    z-index: -1;
+    top: 5rem;
+    left: -20rem;
+    width: 52rem;
+    height: 52rem;
+    border: 1px solid rgba(20,141,131,.08);
+    border-radius: 50%;
+    box-shadow: 0 0 0 7rem rgba(20,141,131,.025), 0 0 0 14rem rgba(20,141,131,.02);
+}
+.modern-site .eyebrow {
+    margin-bottom: 1.5rem;
+    color: var(--teal);
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: .16rem;
+    text-transform: uppercase;
+}
+.modern-site .eyebrow span {
+    display: inline-block;
+    width: 2.5rem;
+    height: .2rem;
+    margin: 0 .7rem .35rem 0;
+    background: #e4a95c;
+}
+.modern-site .hero h1, .modern-site .page-hero h1, .modern-site .login-intro h1 {
+    color: var(--ink);
+    font-size: clamp(4.5rem, 5.2vw, 7.3rem);
+    font-weight: 700;
+    letter-spacing: -.35rem;
+    line-height: 1.04;
+}
+.modern-site .hero h1 span, .modern-site .page-hero h1 span, .modern-site .login-intro h1 span { color: var(--teal); }
+.modern-site .hero-description {
+    max-width: 46rem;
+    margin-top: 2.2rem;
+    color: var(--muted);
+    font-size: 1.7rem;
+    line-height: 1.8;
+}
+.modern-site .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 2.3rem; margin-top: 3rem; }
+.modern-site .primary-button, .modern-site .light-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2rem;
+    min-height: 5rem;
+    padding: 0 2rem;
+    border: 0;
+    border-radius: .7rem;
+    color: #fff;
+    background: var(--teal);
+    font-size: 1.35rem;
+    font-weight: 700;
+    box-shadow: 0 .8rem 2rem rgba(20,141,131,.16);
+}
+.modern-site .primary-button:hover { color: #fff; background: var(--teal-dark); transform: translateY(-2px); }
+.modern-site .primary-button i, .modern-site .light-button i, .modern-site .doctor-details a i { transition: transform .2s ease; }
+.modern-site .primary-button:hover i, .modern-site .light-button:hover i, .modern-site .doctor-details a:hover i { transform: translateX(.35rem); }
+.modern-site .text-link { color: var(--ink); font-size: 1.35rem; font-weight: 700; }
+.modern-site .text-link:hover { color: var(--teal); }
+.modern-site .hero-trust { display: flex; align-items: center; gap: 1.2rem; margin-top: 4.5rem; }
+.modern-site .trust-avatars { display: flex; padding-left: .5rem; }
+.modern-site .trust-avatars span {
+    display: grid;
+    place-items: center;
+    width: 3.4rem;
+    height: 3.4rem;
+    margin-left: -.5rem;
+    border: 2px solid #f5faf8;
+    border-radius: 50%;
+    color: #fff;
+    background: #74aaa1;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+.modern-site .trust-avatars span:nth-child(2) { background: #d29d6b; }
+.modern-site .trust-avatars span:nth-child(3) { color: var(--teal); background: #dcefeb; }
+.modern-site .hero-trust p { color: var(--muted); font-size: 1.15rem; line-height: 1.6; }
+.modern-site .hero-trust strong { color: var(--ink); font-size: 1.25rem; }
+.modern-site .hero-visual { position: relative; align-self: stretch; min-height: 44rem; }
+.modern-site .hero-visual > img {
+    position: absolute;
+    inset: 0 0 0 2rem;
+    width: calc(100% - 2rem);
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15rem 1.5rem 1.5rem 1.5rem;
+    box-shadow: 0 2rem 5rem rgba(25,59,70,.16);
+}
+.modern-site .hero-note {
+    position: absolute;
+    left: -2rem;
+    bottom: 3rem;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    padding: 1.5rem 2rem;
+    border-radius: 1rem;
+    background: #fff;
+    box-shadow: 0 1rem 4rem rgba(25,59,70,.13);
+}
+.modern-site .note-icon { display: grid; place-items: center; width: 4rem; height: 4rem; border-radius: 1rem; color: var(--teal); background: var(--mint); font-size: 1.7rem; }
+.modern-site .hero-note strong, .modern-site .hero-note span:not(.note-icon) { display: block; }
+.modern-site .hero-note strong { margin-bottom: .35rem; font-size: 1.35rem; }
+.modern-site .hero-note div span { color: var(--muted); font-size: 1.1rem; }
+.modern-site .hero-stamp {
+    position: absolute;
+    top: 3rem;
+    right: -2rem;
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+    padding: 1.1rem 1.3rem;
+    color: #fff;
+    background: #e0a75c;
+    border-radius: 1rem;
+    font-size: .9rem;
+    font-weight: 700;
+    letter-spacing: .1rem;
+    line-height: 1.35;
+}
+.modern-site .hero-stamp i { font-size: 2rem; }
+.modern-site .quick-care {
+    position: relative;
+    z-index: 2;
+    width: min(112rem, 87%);
+    margin: -2.7rem auto 0;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: #fff;
+    border-radius: 1.2rem;
+    box-shadow: 0 1rem 4rem rgba(25,59,70,.1);
+}
+.modern-site .quick-care > a { display: flex; align-items: center; gap: 1.2rem; padding: 1rem 1.7rem; border-right: 1px solid #e9efed; }
+.modern-site .quick-care > a:last-child { border: 0; }
+.modern-site .quick-icon { display: grid; flex-shrink: 0; place-items: center; width: 4.5rem; height: 4.5rem; border-radius: 1rem; color: var(--teal); background: #edf7f5; font-size: 1.7rem; }
+.modern-site .quick-care strong, .modern-site .quick-care small { display: block; }
+.modern-site .quick-care strong { font-size: 1.25rem; }
+.modern-site .quick-care small { margin-top: .5rem; color: var(--muted); font-size: 1.05rem; }
+.modern-site .quick-arrow { margin-left: auto; color: #9ab5b0; font-size: 1.2rem; }
+.modern-site .quick-care a:hover .quick-icon { color: #fff; background: var(--teal); }
+.modern-site .home-intro { width: min(112rem, 87%); margin: 10rem auto 4rem; display: flex; justify-content: space-between; align-items: end; gap: 4rem; }
+.modern-site .home-intro h2, .modern-site .team-copy h2, .modern-site .listing-heading h2, .modern-site .doctor-cta h2, .modern-site .home-cta h2 {
+    color: var(--ink);
+    font-size: 4rem;
+    letter-spacing: -.12rem;
+    line-height: 1.15;
+}
+.modern-site .home-intro h2 span { color: var(--teal); }
+.modern-site .home-intro > p { max-width: 47rem; color: var(--muted); font-size: 1.5rem; line-height: 1.8; }
+.modern-site .home-specialties { width: min(112rem, 87%); margin: 0 auto 10rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.8rem; }
+.modern-site .home-specialties article { padding: 2.6rem; border: 1px solid #e6eeeb; border-radius: 1rem; background: #fff; }
+.modern-site .home-specialties article > span { display: grid; place-items: center; width: 4.5rem; height: 4.5rem; color: var(--teal); background: var(--mint); border-radius: 1rem; font-size: 1.8rem; }
+.modern-site .home-specialties h3 { margin: 2rem 0 .8rem; color: var(--ink); font-size: 1.8rem; }
+.modern-site .home-specialties p { color: var(--muted); font-size: 1.25rem; line-height: 1.7; }
+.modern-site .home-specialties .specialty-more { display: grid; place-items: center; background: #f5faf8; border-color: #f5faf8; }
+.modern-site .specialty-more a { color: var(--teal); font-size: 1.4rem; font-weight: 700; }
+.modern-site .specialty-more a i { margin-left: .7rem; }
+.modern-site .home-team { width: min(112rem, 87%); margin: 0 auto 10rem; display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 7rem; }
+.modern-site .team-copy > p:not(.eyebrow) { max-width: 43rem; margin: 1.5rem 0 2.5rem; color: var(--muted); font-size: 1.45rem; line-height: 1.8; }
+.modern-site .team-photo { position: relative; height: 37rem; }
+.modern-site .team-photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 1rem 9rem 1rem 1rem; }
+.modern-site .team-photo-caption { position: absolute; right: 2rem; bottom: 2rem; padding: 1.2rem 1.5rem; border-radius: .7rem; color: var(--ink); background: #fff; font-size: 1.2rem; box-shadow: 0 .5rem 2rem rgba(25,59,70,.12); }
+.modern-site .team-photo-caption i { margin-right: .6rem; color: var(--teal); }
+.modern-site .home-cta, .modern-site .doctor-cta { width: min(112rem, 87%); margin: 0 auto 8rem; padding: 4rem 5rem; display: flex; align-items: center; justify-content: space-between; gap: 3rem; border-radius: 1.2rem; background: #edf7f5; }
+.modern-site .home-cta h2 { max-width: 62rem; }
+.modern-site .light-button { flex-shrink: 0; color: var(--teal); background: #fff; box-shadow: none; }
+.modern-site .light-button:hover { color: #fff; background: var(--teal); }
+.modern-site .modern-footer { padding: 4rem max(6.5%, calc((100% - 124rem) / 2)) 2rem; display: grid; grid-template-columns: 1fr 1.3fr 1fr; align-items: center; gap: 2rem; border-top: 1px solid #e8efed; }
+.modern-site .modern-footer .logo { font-size: 2.1rem; }
+.modern-site .modern-footer > p { color: var(--muted); font-size: 1.1rem; line-height: 1.9; }
+.modern-site .modern-footer > p a:hover, .modern-site .footer-links a:hover { color: var(--teal); }
+.modern-site .footer-links { display: flex; justify-content: end; flex-wrap: wrap; gap: 1.5rem; }
+.modern-site .footer-links a { color: #52696e; font-size: 1.1rem; }
+.modern-site .modern-footer > small { grid-column: 1 / -1; padding-top: 1.5rem; border-top: 1px solid #e8efed; color: #819498; font-size: 1.05rem; }
+
+/* Doctors */
+.modern-site .doctors-page { padding-top: 8.5rem; }
+.modern-site .page-hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 33rem;
+    padding: 7rem max(8%, calc((100% - 112rem) / 2));
+    background: #f2f8f6;
+}
+.modern-site .page-hero h1 { font-size: 5.5rem; }
+.modern-site .page-hero > p:last-of-type { max-width: 57rem; margin-top: 1.8rem; color: var(--muted); font-size: 1.5rem; line-height: 1.8; }
+.modern-site .page-hero-art { position: absolute; top: -8rem; right: 12%; width: 34rem; height: 34rem; display: grid; place-items: center; border-radius: 50%; color: rgba(20,141,131,.16); background: rgba(20,141,131,.07); font-size: 12rem; }
+.modern-site .doctor-listing { width: min(112rem, 87%); margin: 6rem auto 8rem; }
+.modern-site .listing-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 3rem; }
+.modern-site .listing-heading h2 { font-size: 3rem; }
+.modern-site .listing-heading > span { color: var(--muted); font-size: 1.3rem; }
+.modern-site .doctor-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.3rem; }
+.modern-site .doctor-card { overflow: hidden; border: 1px solid #e5eeeb; border-radius: 1.1rem; background: #fff; box-shadow: 0 .8rem 2.5rem rgba(25,59,70,.045); }
+.modern-site .doctor-photo { position: relative; height: 24rem; overflow: hidden; background: var(--mint); }
+.modern-site .doctor-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: transform .3s ease; }
+.modern-site .doctor-card:hover .doctor-photo img { transform: scale(1.035); }
+.modern-site .doctor-mark { position: absolute; bottom: 1.5rem; left: 1.5rem; width: 4rem; height: 4rem; display: grid; place-items: center; color: var(--teal); background: #fff; border-radius: 1rem; font-size: 1.5rem; box-shadow: 0 .4rem 1.5rem rgba(25,59,70,.12); }
+.modern-site .doctor-details { padding: 2rem; }
+.modern-site .doctor-specialty { color: var(--teal); font-size: 1.1rem; font-weight: 700; letter-spacing: .1rem; text-transform: uppercase; }
+.modern-site .doctor-details h3 { margin: .7rem 0 1rem; color: var(--ink); font-size: 2rem; }
+.modern-site .doctor-details > p:not(.doctor-specialty) { min-height: 6rem; color: var(--muted); font-size: 1.25rem; line-height: 1.7; }
+.modern-site .doctor-details > a { display: inline-flex; align-items: center; gap: .7rem; margin-top: 1.6rem; color: var(--teal); font-size: 1.2rem; font-weight: 700; }
+.modern-site .doctor-disclaimer { margin-top: 2rem; color: var(--muted); font-size: 1.15rem; line-height: 1.7; }
+.modern-site .doctor-disclaimer i { margin-right: .5rem; color: var(--teal); }
+.modern-site .doctor-cta { margin-bottom: 7rem; }
+.modern-site .doctor-cta h2 { max-width: 68rem; font-size: 3rem; }
+
+/* Portal */
+.modern-site .login-page { padding: 8.5rem max(7%, calc((100% - 112rem) / 2)) 5rem; background: #f7faf9; }
+.modern-site .login-intro { min-height: 33rem; display: grid; grid-template-columns: 1fr .85fr; align-items: center; gap: 5rem; }
+.modern-site .login-intro h1 { font-size: 5.3rem; }
+.modern-site .login-intro-copy > p:not(.eyebrow) { max-width: 49rem; margin-top: 1.7rem; color: var(--muted); font-size: 1.45rem; line-height: 1.8; }
+.modern-site .login-security { display: flex; align-items: center; gap: 1rem; margin-top: 2.5rem; color: var(--teal); }
+.modern-site .login-security > i { display: grid; place-items: center; width: 4rem; height: 4rem; border-radius: 1rem; background: #e5f3f0; font-size: 1.7rem; }
+.modern-site .login-security strong, .modern-site .login-security small { display: block; }
+.modern-site .login-security strong { color: var(--ink); font-size: 1.2rem; }
+.modern-site .login-security small { margin-top: .3rem; color: var(--muted); font-size: 1.05rem; }
+.modern-site .login-illustration { position: relative; height: 25rem; }
+.modern-site .login-illustration > img { width: 100%; height: 100%; object-fit: cover; border-radius: 1rem 7rem 1rem 1rem; }
+.modern-site .illustration-badge { position: absolute; right: -1.5rem; bottom: 1.5rem; display: flex; align-items: center; gap: 1rem; padding: 1.3rem 1.6rem; border-radius: 1rem; color: var(--teal); background: #fff; box-shadow: 0 .6rem 2rem rgba(25,59,70,.13); }
+.modern-site .illustration-badge i { font-size: 2rem; }
+.modern-site .illustration-badge span { color: var(--ink); font-size: 1.15rem; font-weight: 700; line-height: 1.4; }
+.modern-site .portal-options { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+.modern-site .portal-card { padding: 2.7rem; border: 1px solid #e5eeeb; border-radius: 1.2rem; background: #fff; box-shadow: 0 .6rem 2.5rem rgba(25,59,70,.05); }
+.modern-site .portal-heading { display: flex; align-items: center; gap: 1rem; }
+.modern-site .portal-icon { display: grid; place-items: center; width: 4.3rem; height: 4.3rem; border-radius: 1rem; font-size: 1.6rem; }
+.modern-site .patient-icon { color: var(--teal); background: #e6f4f1; }
+.modern-site .doctor-icon { color: #b17a36; background: #fbf2e5; }
+.modern-site .portal-label { color: var(--muted); font-size: 1.15rem; font-weight: 700; }
+.modern-site .portal-card h2 { margin: 1.5rem 0 .6rem; color: var(--ink); font-size: 2.6rem; }
+.modern-site .portal-card > p:not(.portal-footnote) { margin-bottom: 2rem; color: var(--muted); font-size: 1.25rem; line-height: 1.7; }
+.modern-site .portal-form > label { display: block; margin: 1.5rem 0 .7rem; color: #294850; font-size: 1.15rem; font-weight: 700; }
+.modern-site .input-wrap { position: relative; display: flex; align-items: center; }
+.modern-site .input-wrap > i { position: absolute; left: 1.2rem; color: #91a6a7; font-size: 1.25rem; }
+.modern-site .input-wrap input { width: 100%; height: 4.6rem; padding: 0 4.3rem; border: 1px solid #dfe9e6; border-radius: .65rem; color: var(--ink); background: #fff; font-size: 1.2rem; text-transform: none; }
+.modern-site .input-wrap input::placeholder { color: #9aabad; }
+.modern-site .input-wrap input:focus { border-color: var(--teal); box-shadow: 0 0 0 .3rem rgba(20,141,131,.1); }
+.modern-site .password-toggle { position: absolute; right: 1rem; padding: .5rem; border: 0; color: #829698; background: transparent; cursor: pointer; font-size: 1.35rem; }
+.modern-site .form-options { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 1.3rem 0 1.8rem; }
+.modern-site .remember-option { display: flex; align-items: center; gap: .6rem; color: var(--muted); font-size: 1.1rem; cursor: pointer; }
+.modern-site .remember-option input { accent-color: var(--teal); }
+.modern-site .form-options > a, .modern-site .portal-footnote a { color: var(--teal); font-size: 1.1rem; font-weight: 700; }
+.modern-site .portal-submit { width: 100%; height: 4.7rem; display: flex; align-items: center; justify-content: center; gap: 1rem; border: 0; border-radius: .65rem; color: #fff; background: var(--teal); cursor: pointer; font-size: 1.3rem; font-weight: 700; }
+.modern-site .portal-submit:hover { background: var(--teal-dark); }
+.modern-site .form-status { min-height: 0; color: #a35337; font-size: 1.1rem; line-height: 1.6; }
+.modern-site .form-status:not(:empty) { margin-top: 1rem; }
+.modern-site .portal-footnote { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #e9efed; color: var(--muted); font-size: 1.1rem; line-height: 1.7; }
+.modern-site .portal-demo-note { margin: 2rem auto 0; color: var(--muted); font-size: 1.1rem; line-height: 1.7; text-align: center; }
+.modern-site .portal-demo-note i { margin-right: .5rem; color: var(--teal); }
+
+@media (max-width: 1000px) {
+    .modern-site .site-header { padding: 0 4%; }
+    .modern-site .site-header .navbar ul { gap: 1.4rem; }
+    .modern-site .site-header .navbar ul li a { font-size: 1.2rem; }
+    .modern-site .hero { padding-right: 5%; padding-left: 5%; gap: 3rem; }
+    .modern-site .quick-care, .modern-site .home-intro, .modern-site .home-specialties, .modern-site .home-team, .modern-site .home-cta, .modern-site .doctor-cta, .modern-site .doctor-listing { width: 90%; }
+}
+@media (max-width: 760px) {
+    .modern-site .site-header { position: absolute; height: 7rem; padding: 0 5%; }
+    .modern-site .logo { font-size: 2.1rem; }
+    .modern-site .menu-toggle { display: block; padding: .8rem; border: 0; color: var(--teal); background: transparent; cursor: pointer; font-size: 2rem; }
+    .modern-site .site-header .navbar { position: absolute; top: 7rem; left: 0; display: none; width: 100%; padding: 1rem 5% 2rem; background: #fff; box-shadow: 0 1rem 2rem rgba(25,59,70,.1); }
+    .modern-site .site-header .navbar.nav-toggle { display: block; }
+    .modern-site .site-header .navbar ul { align-items: stretch; flex-direction: column; gap: 0; }
+    .modern-site .site-header .navbar ul li a { display: block; padding: 1rem 0; font-size: 1.5rem; }
+    .modern-site .site-header .navbar ul li a.active::after { display: none; }
+    .modern-site .header-login { padding: .9rem 1rem; font-size: 0; }
+    .modern-site .header-login i { font-size: 1.5rem; }
+    .modern-site .hero { min-height: auto; padding: 12rem 6% 6rem; grid-template-columns: 1fr; gap: 4rem; }
+    .modern-site .hero h1 { font-size: clamp(4.5rem, 12vw, 6.5rem); }
+    .modern-site .hero-visual { min-height: 37rem; margin-left: 1rem; }
+    .modern-site .hero-note { left: -1rem; }
+    .modern-site .hero-stamp { right: -1rem; }
+    .modern-site .quick-care { width: 88%; margin-top: -1.5rem; padding: 1rem; grid-template-columns: 1fr 1fr; }
+    .modern-site .quick-care > a { padding: 1.2rem .8rem; border-bottom: 1px solid #e9efed; }
+    .modern-site .quick-care > a:nth-child(2) { border-right: 0; }
+    .modern-site .quick-care > a:nth-child(n+3) { border-bottom: 0; }
+    .modern-site .quick-icon { width: 3.8rem; height: 3.8rem; }
+    .modern-site .quick-arrow { display: none; }
+    .modern-site .home-intro { margin-top: 7rem; flex-direction: column; align-items: start; gap: 1rem; }
+    .modern-site .home-intro h2, .modern-site .team-copy h2, .modern-site .home-cta h2 { font-size: 3.3rem; }
+    .modern-site .home-specialties { grid-template-columns: 1fr 1fr; }
+    .modern-site .home-specialties article { padding: 1.8rem; }
+    .modern-site .home-team { grid-template-columns: 1fr; gap: 3rem; }
+    .modern-site .team-photo { height: 30rem; }
+    .modern-site .home-cta, .modern-site .doctor-cta { align-items: start; flex-direction: column; padding: 3rem; }
+    .modern-site .modern-footer { padding: 3rem 6%; grid-template-columns: 1fr; }
+    .modern-site .footer-links { justify-content: start; }
+    .modern-site .modern-footer > small { grid-column: auto; }
+    .modern-site .doctors-page { padding-top: 7rem; }
+    .modern-site .page-hero { min-height: 31rem; padding: 6rem 7%; }
+    .modern-site .page-hero h1 { font-size: 4.6rem; }
+    .modern-site .page-hero-art { right: -11rem; opacity: .65; }
+    .modern-site .listing-heading { align-items: start; flex-direction: column; }
+    .modern-site .doctor-grid { grid-template-columns: 1fr 1fr; }
+    .modern-site .doctor-photo { height: 21rem; }
+    .modern-site .doctor-details { padding: 1.5rem; }
+    .modern-site .doctor-details h3 { font-size: 1.7rem; }
+    .modern-site .doctor-details > p:not(.doctor-specialty) { min-height: 9rem; }
+    .modern-site .login-page { padding: 10rem 6% 4rem; }
+    .modern-site .login-intro { grid-template-columns: 1fr; gap: 3rem; padding-bottom: 3rem; }
+    .modern-site .login-intro h1 { font-size: 4.6rem; }
+    .modern-site .login-illustration { height: 22rem; }
+    .modern-site .portal-options { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+@media (max-width: 460px) {
+    .modern-site .site-header { gap: .5rem; }
+    .modern-site .logo { font-size: 1.8rem; }
+    .modern-site .hero-actions { align-items: start; flex-direction: column; gap: 1.6rem; }
+    .modern-site .hero-visual { min-height: 30rem; }
+    .modern-site .hero-visual > img { border-radius: 8rem 1rem 1rem 1rem; }
+    .modern-site .quick-care { width: 94%; }
+    .modern-site .quick-care > a { gap: .8rem; }
+    .modern-site .quick-care strong { font-size: 1.1rem; }
+    .modern-site .quick-care small { font-size: .95rem; }
+    .modern-site .home-specialties { grid-template-columns: 1fr; }
+    .modern-site .doctor-grid { grid-template-columns: 1fr; }
+    .modern-site .doctor-photo { height: 26rem; }
+    .modern-site .doctor-details > p:not(.doctor-specialty) { min-height: 0; }
+    .modern-site .portal-card { padding: 2rem; }
+    .modern-site .form-options { align-items: start; flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .modern-site *, .modern-site *::before, .modern-site *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
